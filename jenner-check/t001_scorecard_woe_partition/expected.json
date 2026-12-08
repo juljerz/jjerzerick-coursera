@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-08T04:27:40.595709Z",
+  "_captured_run_id": "r_dc867a266f8b44a3a03a9433392bf47d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set TEMP_LIB.DS1 has 90 observations and 44 variables.",
+    "NOTE: The data set TEMP_LIB.DS2 has 63 observations and 44 variables.",
+    "NOTE: The data set TEMP_LIB.DS3 has 27 observations and 44 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
