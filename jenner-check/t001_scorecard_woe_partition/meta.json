@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_scorecard_woe_partition",
+  "source_file": "sc.sas",
+  "source_blob_sha": "1f8bc5c9b6715f543acc67bedd8a3b14a52b738d",
+  "source_commit": "0d9b5f0a55d3ceba511f003425f48200fd09f61b",
+  "notes": "WOE transform (DS0 -> DS1) and 70/30 partition (DS1 -> DS2/DS3) from sc.sas lines 257-440, unchanged; autoexec supplies a small synthetic stand-in for temp_lib.DS0, which the original builds from Accepts.csv."
+}
